@@ -1,0 +1,273 @@
+{
+	"Metadata": {
+		"title": "Collègue MCP — Votre Collègue de Développement IA",
+		"description": "Un serveur MCP open-source fournissant 15 outils pour l'analyse de code, le scan de sécurité, le refactoring, les tests et les intégrations DevOps."
+	},
+	"Navbar": {
+		"features": "Fonctionnalités",
+		"tools": "Outils",
+		"integration": "Intégration",
+		"pricing": "Tarifs",
+		"getStarted": "Commencer"
+	},
+	"Hero": {
+		"title": "Votre Collègue de Développement IA.",
+		"subtitle": "Un serveur MCP complet qui apporte l'analyse de code, le scan de sécurité, les tests automatisés et les intégrations DevOps directement dans votre IDE.",
+		"cta1": "Commencer",
+		"cta2": "Voir la Documentation",
+		"stats": {
+			"tools": "Outils MCP",
+			"languages": "Langages Supportés",
+			"patterns": "Patterns de Secrets",
+			"setup": "Temps d'Installation"
+		}
+	},
+	"ValueProp": {
+		"title": "La Puissance de Collègue",
+		"subtitle": "Tout ce dont vous avez besoin pour un workflow de développement sécurisé, efficace et productif.",
+		"cards": {
+			"security": {
+				"title": "Analyse & Sécurité",
+				"description": "Scannez votre code pour détecter les secrets exposés, vulnérabilités, incohérences et configurations IaC dangereuses."
+			},
+			"productivity": {
+				"title": "Productivité & Qualité",
+				"description": "Refactoring, documentation et tests unitaires générés automatiquement avec validation intégrée."
+			},
+			"integrations": {
+				"title": "Intégrations DevOps",
+				"description": "PostgreSQL, GitHub, Sentry et Kubernetes intégrés nativement dans votre IDE."
+			}
+		}
+	},
+	"Tools": {
+		"title": "Outils MCP",
+		"subtitle": "15 outils puissants organisés en 3 catégories pour couvrir l'ensemble de votre workflow de développement.",
+		"categories": {
+			"quality": "Qualité de Code",
+			"security": "Sécurité & Analyse",
+			"integrations": "Intégrations"
+		},
+		"items": {
+			"code_documentation": {
+				"name": "code_documentation",
+				"description": "Génération automatique de documentation en Markdown, RST, HTML ou docstring.",
+				"tag": "Docs"
+			},
+			"code_refactoring": {
+				"name": "code_refactoring",
+				"description": "Refactoring intelligent : renommer, extraire, simplifier, optimiser, nettoyer, moderniser.",
+				"tag": "Refactor"
+			},
+			"test_generation": {
+				"name": "test_generation",
+				"description": "Génération de tests unitaires avec validation automatique et objectifs de couverture.",
+				"tag": "Tests"
+			},
+			"run_tests": {
+				"name": "run_tests",
+				"description": "Exécution de tests avec rapports structurés et sortie détaillée.",
+				"tag": "Tests"
+			},
+			"secret_scan": {
+				"name": "secret_scan",
+				"description": "Détection de 30+ patterns de secrets exposés : AWS, GCP, OpenAI, GitHub, et plus.",
+				"tag": "Sécurité"
+			},
+			"dependency_guard": {
+				"name": "dependency_guard",
+				"description": "Audit supply chain via API OSV Google — vulnérabilités, détection de typosquatting.",
+				"tag": "Sécurité"
+			},
+			"impact_analysis": {
+				"name": "impact_analysis",
+				"description": "Analyse prédictive d'impact avant modifications du code.",
+				"tag": "Analyse"
+			},
+			"repo_consistency_check": {
+				"name": "repo_consistency_check",
+				"description": "Détection d'hallucinations IA : code mort, imports inutilisés, signatures incohérentes.",
+				"tag": "Qualité"
+			},
+			"iac_guardrails_scan": {
+				"name": "iac_guardrails_scan",
+				"description": "Sécurisation IaC : scan de configurations Terraform, Kubernetes, Dockerfile.",
+				"tag": "Sécurité"
+			},
+			"postgres_db": {
+				"name": "postgres_db",
+				"description": "Inspection PostgreSQL : schéma, requêtes lecture seule, stats, index.",
+				"tag": "Base de données"
+			},
+			"github_ops": {
+				"name": "github_ops",
+				"description": "Gestion des repos, PRs, issues, branches et workflows CI/CD.",
+				"tag": "DevOps"
+			},
+			"sentry_monitor": {
+				"name": "sentry_monitor",
+				"description": "Surveillance des erreurs, stacktraces, releases et tags depuis Sentry.",
+				"tag": "Monitoring"
+			},
+			"kubernetes_ops": {
+				"name": "kubernetes_ops",
+				"description": "Inspection des pods, logs, déploiements, services et événements K8s.",
+				"tag": "DevOps"
+			}
+		}
+	},
+	"Watchdog": {
+		"title": "Watchdog — Agent Auto-Réparateur",
+		"subtitle": "Un agent autonome qui surveille Sentry, analyse les erreurs avec un LLM et crée automatiquement des PRs de correction sur GitHub.",
+		"flow": {
+			"step1": "Sentry détecte une erreur",
+			"step2": "Watchdog analyse avec le LLM",
+			"step3": "PR de correction créée sur GitHub"
+		},
+		"features": {
+			"ast": "Validation AST avant commit",
+			"protection": "Protection anti-destruction",
+			"fuzzy": "Fuzzy matching pour corrélation d'erreurs",
+			"multiUser": "Support multi-utilisateurs"
+		},
+		"badges": {
+			"autonomous": "Autonome",
+			"multiUser": "Multi-Utilisateurs"
+		}
+	},
+	"Integration": {
+		"title": "Intégration Rapide",
+		"subtitle": "Démarrez en quelques secondes avec NPX. Compatible avec tous les principaux clients MCP.",
+		"tabs": {
+			"basic": "Configuration de Base",
+			"full": "Configuration Complète"
+		},
+		"envTable": {
+			"title": "Variables d'Environnement",
+			"variable": "Variable",
+			"description": "Description",
+			"tool": "Outil"
+		},
+		"ides": {
+			"title": "IDEs Compatibles",
+			"windsurf": "Windsurf",
+			"cursor": "Cursor",
+			"claude": "Claude Desktop"
+		},
+		"copyButton": "Copier",
+		"copied": "Copié !"
+	},
+	"Pricing": {
+		"title": "Tarification Simple et Transparente",
+		"subtitle": "Cœur open-source avec services managés. Commencez gratuitement, évoluez selon vos besoins.",
+		"toggle": {
+			"monthly": "Mensuel",
+			"annual": "Annuel",
+			"managed": "LLM Managé",
+			"byok": "BYOK"
+		},
+		"annual_discount": "Économisez 20%",
+		"tiers": {
+			"community": {
+				"name": "Community",
+				"price": "Gratuit",
+				"priceByok": "Gratuit",
+				"description": "Pour les développeurs individuels découvrant les outils MCP.",
+				"cta": "Commencer",
+				"features": [
+					"9 outils d'analyse",
+					"Intégrations auto-hébergées",
+					"Support communauté (GitHub)"
+				]
+			},
+			"pro": {
+				"name": "Pro",
+				"price": "19 $",
+				"priceAnnual": "15 $",
+				"priceByok": "9 $",
+				"priceByokAnnual": "7 $",
+				"period": "/mois",
+				"description": "Pour les développeurs professionnels nécessitant des intégrations managées.",
+				"cta": "Essai Gratuit",
+				"popular": "Populaire",
+				"features": [
+					"Les 13 outils",
+					"Intégrations managées",
+					"Watchdog (1 org Sentry)",
+					"500 requêtes LLM/mois",
+					"Support email prioritaire"
+				]
+			},
+			"team": {
+				"name": "Team",
+				"price": "49 $",
+				"priceAnnual": "39 $",
+				"priceByok": "29 $",
+				"priceByokAnnual": "23 $",
+				"period": "/mois/utilisateur",
+				"description": "Pour les équipes nécessitant SSO, multi-utilisateurs et ressources illimitées.",
+				"cta": "Contacter les Ventes",
+				"features": [
+					"Les 13 outils",
+					"Orgs Sentry illimitées",
+					"Requêtes LLM illimitées",
+					"Config Registry multi-utilisateurs",
+					"SSO / OAuth (Keycloak)",
+					"Support SLA 99.9%"
+				]
+			}
+		},
+		"byokNote": "BYOK : Bring Your Own Key — utilisez votre propre clé API LLM (Google Gemini, etc.)"
+	},
+	"FAQ": {
+		"title": "Questions Fréquemment Posées",
+		"items": {
+			"q1": {
+				"question": "Quels clients MCP sont supportés ?",
+				"answer": "Collègue fonctionne avec tout client compatible MCP, notamment Windsurf, Cursor, Claude Desktop et tout éditeur supportant le Model Context Protocol."
+			},
+			"q2": {
+				"question": "Quels langages de programmation sont supportés ?",
+				"answer": "Les outils d'analyse supportent Python, TypeScript et JavaScript. Les outils d'intégration (PostgreSQL, GitHub, Sentry, Kubernetes) sont agnostiques au langage."
+			},
+			"q3": {
+				"question": "Comment configurer le LLM pour le Watchdog ?",
+				"answer": "Le Watchdog utilise Google Gemini par défaut. Configurez votre variable d'environnement GOOGLE_API_KEY, ou utilisez l'option BYOK pour fournir votre propre clé API."
+			},
+			"q4": {
+				"question": "Le SSO/OAuth est-il supporté ?",
+				"answer": "Oui, le plan Team inclut un Keycloak managé pour le SSO/OAuth. Les plans Community et Pro utilisent l'authentification par clé API."
+			},
+			"q5": {
+				"question": "Y a-t-il des endpoints HTTP utiles ?",
+				"answer": "Oui, le serveur expose des endpoints de health check, métriques et configuration. Consultez la documentation pour la référence API complète."
+			}
+		}
+	},
+	"CTA": {
+		"title": "Prêt à améliorer votre workflow de développement ?",
+		"subtitle": "Rejoignez des milliers de développeurs utilisant Collègue pour écrire du code meilleur et plus sûr — plus rapidement.",
+		"button": "Commencer Gratuitement"
+	},
+	"Footer": {
+		"tagline": "Votre Collègue de Développement IA",
+		"product": {
+			"title": "Produit",
+			"features": "Fonctionnalités",
+			"tools": "Outils",
+			"pricing": "Tarifs"
+		},
+		"resources": {
+			"title": "Ressources",
+			"docs": "Documentation",
+			"github": "GitHub",
+			"npm": "NPM"
+		},
+		"legal": {
+			"title": "Légal",
+			"privacy": "Politique de Confidentialité",
+			"terms": "Conditions d'Utilisation"
+		},
+		"copyright": "© 2026 VynoDePal. Tous droits réservés."
+	}
+}
